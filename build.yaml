@@ -1,0 +1,23 @@
+app-name: SportTracker
+package-name: com.example.sporttracker
+version: 1.0.0
+build-number: 1
+icon: assets/icon.png
+
+android:
+  permissions:
+    - android.permission.WRITE_EXTERNAL_STORAGE
+    - android.permission.READ_EXTERNAL_STORAGE
+    - android.permission.BODY_SENSORS
+    - android.permission.ACTIVITY_RECOGNITION
+  min-sdk-version: 21
+  target-sdk-version: 34
+
+requirements:
+  - flet>=0.22.0
+  - sqlalchemy>=2.0.0
+  - plyer>=2.1.0
+
+include:
+  - "src/sporttrack/*.py"
+  - "assets/*"
